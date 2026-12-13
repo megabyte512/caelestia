@@ -100,8 +100,7 @@ return {
     kbNormalizeWindow          = "CTRL + SUPER + ALT + Backslash",
     kbWindowPip                = "SUPER + ALT + Backslash",
     kbPinWindow                = "SUPER + P",
-    kbWindowFullscreen         = "SUPER + F",
-    kbWindowBorderedFullscreen = "SUPER + ALT + F",
+    kbWindowFullscreen         = "SUPER + ALT + F",
     kbToggleWindowFloating     = "SUPER + ALT + Space",
     kbCloseWindow              = "SUPER + Q",
 
@@ -116,7 +115,7 @@ return {
     kbTerminal                 = "SUPER + T",
     kbBrowser                  = "SUPER + W",
     kbEditor                   = "SUPER + C",
-    kbFileExplorer             = "SUPER + E",
+    kbFileExplorer             = "SUPER + F",
     kbAudioSettings            = "CTRL + ALT + V",
 
     -- Utilities
@@ -140,9 +139,9 @@ return {
     kbSession                  = "CTRL + ALT + Delete",
     kbShowSidebar              = "SUPER + N",
     kbClearNotifs              = "CTRL + ALT + C",
-    kbLock                     = "CTRL + L",
-    kbRestoreLock              = "CTRL + ALT + L",
-    kbSleep                    = "CTRL + SHIFT + L",
+    kbLock                     = "SUPER + E",
+    kbRestoreLock              = "SUPER + ALT + E",
+    kbSleep                    = "SUPER + SHIFT + E",
 
     -- Clipboard and emoji picker
     kbClipboard                = "SUPER + V",
