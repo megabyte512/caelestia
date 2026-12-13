@@ -63,7 +63,6 @@ create_bind(
 create_bind(vars.kbSession, hl.dsp.global("caelestia:session"))
 create_bind(vars.kbShowSidebar, hl.dsp.global("caelestia:sidebar"))
 create_bind(vars.kbClearNotifs, hl.dsp.global("caelestia:clearNotifs"), locked)
-create_bind(vars.kbShowPanels, hl.dsp.global("caelestia:showall"))
 create_bind(vars.kbLock, hl.dsp.global("caelestia:lock"))
 
 -- Restore lock
@@ -115,6 +114,14 @@ for _, dir in ipairs({ "left", "right", "up", "down" }) do
     create_bind("SUPER + " .. dir, hl.dsp.focus({ direction = dir }))
     create_bind("SUPER + SHIFT + " .. dir, hl.dsp.window.move({ direction = dir }))
 end
+create_bind("SUPER + H", hl.dsp.focus({ direction = "left" }))
+create_bind("SUPER + J", hl.dsp.focus({ direction = "down" }))
+create_bind("SUPER + K", hl.dsp.focus({ direction = "up"   }))
+create_bind("SUPER + L", hl.dsp.focus({ direction = "right"}))
+create_bind("SUPER + SHIFT + H",hl.dsp.window.move({ direction = "left" }))
+create_bind("SUPER + SHIFT + J",hl.dsp.window.move({ direction = "down" }))
+create_bind("SUPER + SHIFT + K",hl.dsp.window.move({ direction = "up"   }))
+create_bind("SUPER + SHIFT + L",hl.dsp.window.move({ direction = "right"}))
 
 create_bind(vars.kbWindowDecreaseWidth, fn.resize_active_window(-10, 0), repeating)
 create_bind(vars.kbWindowIncreaseWidth, fn.resize_active_window(10, 0), repeating)

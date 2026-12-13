@@ -140,10 +140,9 @@ return {
     kbSession                  = "CTRL + ALT + Delete",
     kbShowSidebar              = "SUPER + N",
     kbClearNotifs              = "CTRL + ALT + C",
-    kbShowPanels               = "SUPER + K",
-    kbLock                     = "SUPER + L",
-    kbRestoreLock              = "SUPER + ALT + L",
-    kbSleep                    = "SUPER + SHIFT + L",
+    kbLock                     = "CTRL + L",
+    kbRestoreLock              = "CTRL + ALT + L",
+    kbSleep                    = "CTRL + SHIFT + L",
 
     -- Clipboard and emoji picker
     kbClipboard                = "SUPER + V",
