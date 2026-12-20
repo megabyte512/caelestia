@@ -113,7 +113,7 @@ return {
 
     -- Apps
     kbTerminal                 = "SUPER + T",
-    kbBrowser                  = "SUPER + W",
+    kbBrowser                  = "SUPER + B",
     kbEditor                   = "SUPER + C",
     kbFileExplorer             = "SUPER + F",
     kbAudioSettings            = "CTRL + ALT + V",
